@@ -8,6 +8,17 @@ Terminal typing trainer. Tracks WPM, accuracy, and suggests words to practice.
 pip install -r requirements.txt
 ```
 
+**Workshop / China-hosted environments:** PyPI is not reachable from there, so plain
+`pip install` hangs. Do not retry it with longer timeouts. Install through the mirror instead:
+
+```bash
+pip install -i https://mirrors.aliyun.com/pypi/simple/ --trusted-host mirrors.aliyun.com \
+  --break-system-packages -r requirements.txt
+```
+
+The dependencies (`rich`, `typer`, `readchar`, `pytest`) may already be installed; check with
+`python3 -c "import rich, typer, readchar"` before installing anything.
+
 ## Run
 
 ```bash
